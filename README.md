@@ -1,44 +1,32 @@
-# 左右反転画像　生成プログラムflip.py
-## 1.概要
-引数で指定した画像の左右反転画像を作成するpython3で動作するプログラムです。
-## ２.ソースコード
-```python
-# このプログラムは python3用です。
-# あらかじめ pip install pillow で pillow をインストールしておきます。
-from PIL import Image
-import sys
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>山の朝を歩こう</title>
+</head>
+<body>
 
-# コマンドライン引数から入力画像と出力画像のファイル名を取得
-input_image = sys.argv[1]
-output_image = sys.argv[2]
+<h1>山の朝を歩こう</h1>
 
-# 画像の読み込み
-img = Image.open(input_image)
+<h2>山の朝が気持ちいい理由</h2>
 
-# 画像の左右反転
-img_flip = img.transpose(Image.FLIP_LEFT_RIGHT)
+<p>朝はやい時間の山道には、日中とはちがう良さがあります。</p>
 
-# 画像の保存
-img_flip.save(output_image)
-```
-## 3.使い方
-### 3.1実行例
-- コマンドラインフォーマット
-```
-python3 flip.py <input_image_path> <output_image_path>
-```
+<ul>
+  <li>空気がすんでいて、遠くまで見わたせる</li>
+  <li>鳥の声がよく聞こえる</li>
+  <li>日ざしがやわらかく、歩きやすい</li>
+</ul>
 
-- 利用例  
-```
-python3 flip.py input.jpg output.jpg
-```
+<img src="cl16-3_picture.svg" alt="山の朝のイラスト">
 
-### 3.2. 出力結果
+<h2>HTML メモ（記号の書き方）</h2>
 
-- 以下のように入力画像の左右反転画像が出力されます。
+<p>&lt;h2&gt; は中見出しをあらわすタグです。</p>
 
-| 入力画像(input.jpg) | 出力画像(output.jpg) |
-| --- | --- |
-|![input](./input.jpg) | ![output](./output.jpg) |
+<p>画像を表示するには &lt;img&gt; タグを使います。</p>
 
-以上
+<p>&amp;yen; と書くと、円記号 ¥ になります。</p>
+
+</body>
+</html>
